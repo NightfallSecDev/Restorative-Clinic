@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Emergency | Restorative Clinic</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      margin-top: 3rem;
+    }
+    .emergency-banner {
+      background-color: #ffefef;
+      border-left: 4px solid #e74c3c;
+      padding: 1.5rem;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 2rem;
+    }
+    .emergency-banner h3 {
+      color: #c0392b;
+      margin-bottom: 0.5rem;
+    }
+    .emergency-banner p {
+      color: #e74c3c;
+      margin: 0;
+    }
+    @media (max-width: 768px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+        </svg>
+        Restorative<span>Clinic</span>
+      </a>
+      <nav class="desktop-nav" style="display: flex; gap: 2rem; align-items: center;">
+        <a href="about.html" style="text-decoration: none; color: var(--navy); font-weight: 600;">About Us</a>
+        <a href="lookbook.html" style="text-decoration: none; color: var(--navy); font-weight: 600;">Lookbook</a>
+        <a href="contact.html" style="text-decoration: none; color: var(--navy); font-weight: 600;">Contact</a>
+      </nav>
+      <div class="desktop-actions">
+        <a href="booking.html" class="btn btn-primary">Book Appointment</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="services" style="padding-top: 3rem;">
+    <div class="container">
+      <h1 style="font-size: 2.5rem; margin-bottom: 1rem;">Get in Touch</h1>
+      <p style="max-width: 600px; margin-bottom: 2rem;">Our patient coordinators are ready to assist you. Whether you have questions about treatments or need urgent assistance, reach out below.</p>
+
+      <div class="contact-grid">
+        <!-- Form Column -->
+        <div style="background: var(--white); padding: 2rem; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.02);">
+          <h3 style="margin-bottom: 1.5rem;">Send a Message</h3>
+          <div class="form-group">
+            <label>Name</label>
+            <input type="text" class="form-control" placeholder="Your name">
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" class="form-control" placeholder="Your email address">
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <input type="text" class="form-control" placeholder="How can we help?">
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea class="form-control" rows="4" placeholder="Your message here..."></textarea>
+          </div>
+          <button class="btn btn-primary" style="width: 100%;">Submit Inquiry</button>
+        </div>
+
+        <!-- Info Column -->
+        <div>
+          <div id="emergency" class="emergency-banner">
+            <h3>Medical Emergency?</h3>
+            <p>If you are experiencing a severe medical emergency, please call your local emergency services immediately. For post-op urgent inquiries, call our 24/7 hotline at <strong>(555) 911-0000</strong>.</p>
+          </div>
+          
+          <div style="margin-bottom: 2rem;">
+            <h3 style="margin-bottom: 0.5rem;">Our Clinic</h3>
+            <p>123 Wellness Boulevard, Suite 400<br>Beverly Hills, CA 90210</p>
+          </div>
+
+          <div style="margin-bottom: 2rem;">
+            <h3 style="margin-bottom: 0.5rem;">Contact Info</h3>
+            <p>Phone: (555) 123-4567<br>Email: concierge@restorativeclinic.com</p>
+          </div>
+
+          <div>
+            <h3 style="margin-bottom: 0.5rem;">Hours of Operation</h3>
+            <p>Monday - Friday: 8:00 AM - 6:00 PM<br>Saturday: 9:00 AM - 2:00 PM<br>Sunday: Closed</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fixed Bottom Action Bar for Mobile -->
+  <div class="fixed-action-bar">
+    <a href="tel:5559110000" class="btn btn-secondary" style="background-color: #ffefef; color: #c0392b;">Call Emergency</a>
+    <a href="booking.html" class="btn btn-primary">Book Now</a>
+  </div>
+
+</body>
+</html>

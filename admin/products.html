@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Treatments | Restorative Clinic Admin</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <style>
+    .admin-layout {
+      display: grid;
+      grid-template-columns: 250px 1fr;
+      min-height: calc(100vh - 80px);
+    }
+    .sidebar {
+      background-color: var(--white);
+      border-right: 1px solid #e1e8ed;
+      padding: 2rem 1rem;
+    }
+    .nav-link {
+      display: block;
+      padding: 0.75rem 1rem;
+      color: var(--navy);
+      text-decoration: none;
+      border-radius: 8px;
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
+    .nav-link:hover, .nav-link.active {
+      background-color: var(--teal);
+    }
+    .admin-content {
+      padding: 3rem;
+    }
+    .table-wrapper {
+      background: var(--white);
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+    th, td {
+      padding: 1rem;
+      border-bottom: 1px solid #e1e8ed;
+    }
+    th {
+      font-weight: 600;
+      color: var(--gray);
+    }
+    
+    @media (max-width: 768px) {
+      .admin-layout {
+        grid-template-columns: 1fr;
+      }
+      .sidebar {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container navbar" style="max-width: 100%; padding: 0 2rem;">
+      <a href="#" class="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+        </svg>
+        Restorative<span>Clinic</span> Admin
+      </a>
+      <div>
+        <a href="../storefront/shop.html" class="btn btn-secondary">View Site</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="admin-layout">
+    <aside class="sidebar">
+      <nav>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="products.html" class="nav-link active">Treatments / Products</a>
+        <a href="#" class="nav-link">Appointments</a>
+        <a href="#" class="nav-link">Patients (EMR)</a>
+      </nav>
+    </aside>
+
+    <main class="admin-content">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+        <h1>Treatments Catalog</h1>
+        <button class="btn btn-primary">Add Treatment</button>
+      </div>
+      
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Category</th>
+              <th>Duration</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Advanced Skin Resurfacing</td>
+              <td>Aesthetic Dermatology</td>
+              <td>60 min</td>
+              <td><span style="color: green; font-weight: bold;">Active</span></td>
+              <td><a href="#" style="color: var(--navy);">Edit</a></td>
+            </tr>
+            <tr>
+              <td>Dental Implants Assessment</td>
+              <td>Restorative Dentistry</td>
+              <td>45 min</td>
+              <td><span style="color: green; font-weight: bold;">Active</span></td>
+              <td><a href="#" style="color: var(--navy);">Edit</a></td>
+            </tr>
+            <tr>
+              <td>Holistic Wellness Scan</td>
+              <td>Consultation</td>
+              <td>30 min</td>
+              <td><span style="color: var(--gray); font-weight: bold;">Draft</span></td>
+              <td><a href="#" style="color: var(--navy);">Edit</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

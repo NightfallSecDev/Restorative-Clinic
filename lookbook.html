@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lookbook | Restorative Clinic</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+    .gallery-item {
+      background-color: var(--white);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+      transition: transform 0.3s ease;
+    }
+    .gallery-item:hover {
+      transform: translateY(-5px);
+    }
+    .gallery-image {
+      width: 100%;
+      height: 250px;
+      background: linear-gradient(135deg, var(--teal) 0%, #b2dfdb 100%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: var(--navy);
+      font-size: 3rem;
+    }
+    .gallery-caption {
+      padding: 1.5rem;
+    }
+    .gallery-caption h4 {
+      margin-bottom: 0.5rem;
+    }
+    .gallery-caption p {
+      font-size: 0.9rem;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+        </svg>
+        Restorative<span>Clinic</span>
+      </a>
+      <nav class="desktop-nav" style="display: flex; gap: 2rem; align-items: center;">
+        <a href="about.html" style="text-decoration: none; color: var(--navy); font-weight: 600;">About Us</a>
+        <a href="lookbook.html" style="text-decoration: none; color: var(--navy); font-weight: 600;">Lookbook</a>
+        <a href="contact.html" style="text-decoration: none; color: var(--navy); font-weight: 600;">Contact</a>
+      </nav>
+      <div class="desktop-actions">
+        <a href="booking.html" class="btn btn-primary">Book Appointment</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="services">
+    <div class="container">
+      <div style="text-align: center; max-width: 600px; margin: 0 auto;">
+        <h1 style="font-size: 2.5rem; margin-bottom: 1rem;">Clinical Excellence</h1>
+        <p>Explore some of our restorative treatments and the pristine environment we cultivate for our patients.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Item 1 -->
+        <div class="gallery-item">
+          <div class="gallery-image">✨</div>
+          <div class="gallery-caption">
+            <h4>Aesthetic Rejuvenation</h4>
+            <p>Non-invasive skin treatments utilizing the latest clinical technology.</p>
+          </div>
+        </div>
+        <!-- Item 2 -->
+        <div class="gallery-item">
+          <div class="gallery-image">🦷</div>
+          <div class="gallery-caption">
+            <h4>Implant Restoration</h4>
+            <p>State-of-the-art dental implants providing natural-looking results.</p>
+          </div>
+        </div>
+        <!-- Item 3 -->
+        <div class="gallery-item">
+          <div class="gallery-image">🌿</div>
+          <div class="gallery-caption">
+            <h4>Recovery Lounges</h4>
+            <p>Serene, private spaces designed to aid in your holistic recovery process.</p>
+          </div>
+        </div>
+        <!-- Item 4 -->
+        <div class="gallery-item">
+          <div class="gallery-image">🔬</div>
+          <div class="gallery-caption">
+            <h4>Advanced Diagnostics</h4>
+            <p>Precision imagery and analysis ensuring accurate treatment plans.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fixed Bottom Action Bar for Mobile -->
+  <div class="fixed-action-bar">
+    <a href="index.html" class="btn btn-secondary">Home</a>
+    <a href="booking.html" class="btn btn-primary">Book Now</a>
+  </div>
+
+</body>
+</html>
